@@ -72,3 +72,10 @@ This repository.
   * Add scripts gradlew (GNU), gradlew.bat (Windows)
 
 # floscher/refactoring
+* .gitignore
+* Remove *.class, *.html
+* Move files around
+* Remove Makefile
+* Switch to LGPLv3
+
+* Add toplevel Makefile
