@@ -54,12 +54,12 @@ This repository.
 
 # floscher/osm (osm = OpenStreetMap)
 * Remove trailing whitespace
-* Remove *.class
+* Remove *.class, *.jar, *.tar.gz
 * Replace localization system: from java.util.Locale to org.openstreetmap.josm.tools.I18n
 
 # floscher/master
 * Remove trailing whitespace
-* Remove *.class, *.html
+* Remove *.class, *.html, *.jar, *.tar.gz
 * Move files around to match src/main/java...
 * .gitignore
 * Remove Makefile
@@ -73,9 +73,8 @@ This repository.
 
 # floscher/refactoring
 * .gitignore
-* Remove *.class, *.html
+* Remove *.class, *.html, *.jar, *.tar.gz
 * Move files around
 * Remove Makefile
 * Switch to LGPLv3
-
 * Add toplevel Makefile
