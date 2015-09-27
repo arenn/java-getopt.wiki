@@ -3,3 +3,51 @@ arenn's java-getopt has a number of forks with many interesting additional featu
 This page aims at describing the forks and the differences they make compared to arenn/java-getopt, and should help you choose a fork to clone for your specific use.
 
 The list of forks/branches can be seen on https://github.com/arenn/java-getopt/network
+
+# arenn/master
+This repository.
+
+# kevin-canadian/patch-1
+* Add "package gnu.getopt".
+
+# thelastender/master
+* Create README.md
+
+# obourdon/master
+* .gitignore
+* Reindent
+* Add README.md
+* Add pom.xml for Maven builds
+* Delete *.class
+* Possible small changes (hard to see with reindent)
+
+# popovb/master
+* Delete *.class, *.jar, *.tar.gz, *.html
+* .gitignore
+* Move files around
+* Demo: add package gnu.getopt.demo
+* Fix build.xml; build.xml generates javadoc
+* Remove Makefile
+
+# hildo/mstarVersion
+* .gitignore
+* Demo: add package gnu.getopt
+* Add pom.xml for Maven builds
+* Copy (!) files into another directory tree
+* Reindent
+
+# hildo/demoPackageDefined
+* Demo: add package gnu.getopt
+* Reindent
+
+# mernst/master
+* Fix a null pointer dereference bug
+
+# typetools/master
+* Add toplevel Makefile
+* Add README.md
+* Important adaptation to the Checker Framework: http://types.cs.washington.edu/checker-framework/
+  * Annotate with @Nullable, @AnnotatedFor, @Pure...
+  * Call the nullness checker
+* .gitignore
+* javadoc fixes
