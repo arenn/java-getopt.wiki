@@ -51,3 +51,24 @@ This repository.
   * Call the nullness checker
 * .gitignore
 * javadoc fixes
+
+# floscher/osm (osm = OpenStreetMap)
+* Remove trailing whitespace
+* Remove *.class
+* Replace localization system: from java.util.Locale to org.openstreetmap.josm.tools.I18n
+
+# floscher/master
+* Remove trailing whitespace
+* Remove *.class, *.html
+* Move files around to match src/main/java...
+* .gitignore
+* Remove Makefile
+* Remove buildx.xml (Ant)
+* Switch to LGPLv3
+* Move text files to Markdown (.md)
+* Add Gradle support:
+  * Add build.gradle
+  * Add gradle-wrapper.jar into the repository (!)
+  * Add scripts gradlew (GNU), gradlew.bat (Windows)
+
+# floscher/refactoring
