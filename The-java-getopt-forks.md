@@ -8,9 +8,11 @@ The list of forks/branches can be seen on https://github.com/arenn/java-getopt/n
 This repository.
 
 # kevin-canadian/patch-1
+link: https://github.com/kevin-canadian/java-getopt
 * Add "package gnu.getopt".
 
 # thelastender/master
+link: https://github.com/thelastender/java-getopt
 * Create README.md
 
 # obourdon/master
