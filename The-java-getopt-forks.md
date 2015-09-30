@@ -34,6 +34,7 @@ link: https://github.com/popovb/java-getopt/network
 * Remove Makefile
 
 # hildo/mstarVersion
+link: https://github.com/hildo/java-getopt/network
 * .gitignore
 * Demo: add package gnu.getopt
 * Add pom.xml for Maven builds
@@ -41,27 +42,32 @@ link: https://github.com/popovb/java-getopt/network
 * Reindent
 
 # hildo/demoPackageDefined
+link: https://github.com/hildo/java-getopt/network
 * Demo: add package gnu.getopt
 * Reindent
 
 # mernst/master
+link: https://github.com/mernst/java-getopt/network
 * Fix a null pointer dereference bug
 
 # typetools/master
+link: https://github.com/typetools/java-getopt/network
 * Add toplevel Makefile
 * Add README.md
-* Important adaptation to the Checker Framework: http://types.cs.washington.edu/checker-framework/
+* Important adaptation to the nice Checker Framework: http://types.cs.washington.edu/checker-framework/
   * Annotate with @Nullable, @AnnotatedFor, @Pure...
   * Call the nullness checker
 * .gitignore
 * javadoc fixes
 
 # floscher/osm (osm = OpenStreetMap)
+link: https://github.com/floscher/java-getopt/network
 * Remove trailing whitespace
 * Remove *.class, *.jar, *.tar.gz
 * Replace localization system: from java.util.Locale to org.openstreetmap.josm.tools.I18n
 
 # floscher/master
+link: https://github.com/floscher/java-getopt/network
 * Remove trailing whitespace
 * Remove *.class, *.html, *.jar, *.tar.gz
 * Move files around to match src/main/java...
@@ -76,6 +82,7 @@ link: https://github.com/popovb/java-getopt/network
   * Add scripts gradlew (GNU), gradlew.bat (Windows)
 
 # floscher/refactoring
+link: https://github.com/floscher/java-getopt/network
 * .gitignore
 * Remove *.class, *.html, *.jar, *.tar.gz
 * Move files around
