@@ -4,88 +4,89 @@ This page aims at describing the forks and the differences they make compared to
 
 The list of forks/branches can be seen on https://github.com/arenn/java-getopt/network
 
-# arenn/master
-This repository.
+# Main forks
 
-# kevin-canadian/patch-1
-link: https://github.com/kevin-canadian/java-getopt/network
-* Add "package gnu.getopt".
-
-# thelastender/master
-link: https://github.com/thelastender/java-getopt/network
-* Create README.md
-
-# obourdon/master
+## obourdon/master
 link: https://github.com/obourdon/java-getopt/network
+* Add pom.xml for Maven builds
+* Delete *.class
 * .gitignore
 * Reindent
 * Add README.md
-* Add pom.xml for Maven builds
-* Delete *.class
 * Possible small changes (hard to see with reindent)
 
-# popovb/master
+## popovb/master
 link: https://github.com/popovb/java-getopt/network
+* Move files around
+* Fix build.xml; build.xml generates javadoc
 * Delete *.class, *.jar, *.tar.gz, *.html
 * .gitignore
-* Move files around
 * Demo: add package gnu.getopt.demo
-* Fix build.xml; build.xml generates javadoc
 * Remove Makefile
 
-# hildo/mstarVersion
+## hildo/mstarVersion
 link: https://github.com/hildo/java-getopt/network
+* Add pom.xml for Maven builds
 * .gitignore
 * Demo: add package gnu.getopt
-* Add pom.xml for Maven builds
 * Copy (!) files into another directory tree
 * Reindent
 
-# hildo/demoPackageDefined
-link: https://github.com/hildo/java-getopt/network
-* Demo: add package gnu.getopt
-* Reindent
-
-# mernst/master
-link: https://github.com/mernst/java-getopt/network
-* Fix a null pointer dereference bug
-
-# typetools/master
+## typetools/master
 link: https://github.com/typetools/java-getopt/network
-* Add toplevel Makefile
-* Add README.md
 * Important adaptation to the nice Checker Framework: http://types.cs.washington.edu/checker-framework/
   * Annotate with @Nullable, @AnnotatedFor, @Pure...
   * Call the nullness checker
+* Add toplevel Makefile
+* Add README.md
 * .gitignore
 * javadoc fixes
 
-# floscher/osm (osm = OpenStreetMap)
+## floscher/osm (osm = OpenStreetMap)
 link: https://github.com/floscher/java-getopt/network
-* Remove trailing whitespace
-* Remove *.class, *.jar, *.tar.gz
 * Replace localization system: from java.util.Locale to org.openstreetmap.josm.tools.I18n
-
-# floscher/master
-link: https://github.com/floscher/java-getopt/network
+* Remove *.class, *.jar, *.tar.gz
 * Remove trailing whitespace
+
+## floscher/master
+link: https://github.com/floscher/java-getopt/network
+* Add Gradle support:
+  * Add build.gradle
+  * Add gradle-wrapper.jar into the repository (!)
+  * Add scripts gradlew (GNU), gradlew.bat (Windows)
 * Remove *.class, *.html, *.jar, *.tar.gz
+* Remove trailing whitespace
 * Move files around to match src/main/java...
 * .gitignore
 * Remove Makefile
 * Remove buildx.xml (Ant)
 * Switch to LGPLv3
 * Move text files to Markdown (.md)
-* Add Gradle support:
-  * Add build.gradle
-  * Add gradle-wrapper.jar into the repository (!)
-  * Add scripts gradlew (GNU), gradlew.bat (Windows)
 
-# floscher/refactoring
+## floscher/refactoring
 link: https://github.com/floscher/java-getopt/network
-* .gitignore
-* Remove *.class, *.html, *.jar, *.tar.gz
-* Move files around
-* Remove Makefile
 * Switch to LGPLv3
 * Add toplevel Makefile
+* Move files around
+* Remove *.class, *.html, *.jar, *.tar.gz
+* .gitignore
+* Remove Makefile
+
+# Other forks
+
+## mernst/master
+link: https://github.com/mernst/java-getopt/network
+* Fix a null pointer dereference bug
+
+## kevin-canadian/patch-1
+link: https://github.com/kevin-canadian/java-getopt/network
+* Add "package gnu.getopt".
+
+## thelastender/master
+link: https://github.com/thelastender/java-getopt/network
+* Create README.md
+
+## hildo/demoPackageDefined
+link: https://github.com/hildo/java-getopt/network
+* Demo: add package gnu.getopt
+* Reindent
