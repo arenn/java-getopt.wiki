@@ -8,14 +8,15 @@ The list of forks/branches can be seen on https://github.com/arenn/java-getopt/n
 This repository.
 
 # kevin-canadian/patch-1
-link: https://github.com/kevin-canadian/java-getopt
+link: https://github.com/kevin-canadian/java-getopt/network
 * Add "package gnu.getopt".
 
 # thelastender/master
-link: https://github.com/thelastender/java-getopt
+link: https://github.com/thelastender/java-getopt/network
 * Create README.md
 
 # obourdon/master
+link: https://github.com/obourdon/java-getopt/network
 * .gitignore
 * Reindent
 * Add README.md
@@ -24,6 +25,7 @@ link: https://github.com/thelastender/java-getopt
 * Possible small changes (hard to see with reindent)
 
 # popovb/master
+link: https://github.com/popovb/java-getopt/network
 * Delete *.class, *.jar, *.tar.gz, *.html
 * .gitignore
 * Move files around
