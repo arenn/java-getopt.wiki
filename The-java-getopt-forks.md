@@ -8,6 +8,7 @@ The list of forks/branches can be seen on https://github.com/arenn/java-getopt/n
 
 ## obourdon/master
 Last commit: 06jan15
+
 link: https://github.com/obourdon/java-getopt/network
 * Add pom.xml for Maven builds
 * Delete *.class
@@ -18,6 +19,7 @@ link: https://github.com/obourdon/java-getopt/network
 
 ## popovb/master
 Last commit: 20jan15
+
 link: https://github.com/popovb/java-getopt/network
 * Move files around
 * Fix build.xml; build.xml generates javadoc
@@ -28,6 +30,7 @@ link: https://github.com/popovb/java-getopt/network
 
 ## hildo/mstarVersion
 Last commit: 03mar15
+
 link: https://github.com/hildo/java-getopt/network
 * Add pom.xml for Maven builds
 * .gitignore
@@ -37,6 +40,7 @@ link: https://github.com/hildo/java-getopt/network
 
 ## typetools/master
 Last commit: 11aug15
+
 link: https://github.com/typetools/java-getopt/network
 * Important adaptation to the nice Checker Framework: http://types.cs.washington.edu/checker-framework/
   * Annotate with @Nullable, @AnnotatedFor, @Pure...
@@ -48,6 +52,7 @@ link: https://github.com/typetools/java-getopt/network
 
 ## floscher/osm (osm = OpenStreetMap)
 Last commit: 28apr15
+
 link: https://github.com/floscher/java-getopt/network
 * Replace localization system: from java.util.Locale to org.openstreetmap.josm.tools.I18n
 * Remove *.class, *.jar, *.tar.gz
@@ -55,6 +60,7 @@ link: https://github.com/floscher/java-getopt/network
 
 ## floscher/master
 Last commit: 22may15
+
 link: https://github.com/floscher/java-getopt/network
 * Add Gradle support:
   * Add build.gradle
@@ -71,6 +77,7 @@ link: https://github.com/floscher/java-getopt/network
 
 ## floscher/refactoring
 Last commit: 23may15
+
 link: https://github.com/floscher/java-getopt/network
 * Switch to LGPLv3
 * Add toplevel Makefile
@@ -83,21 +90,25 @@ link: https://github.com/floscher/java-getopt/network
 
 ## mernst/master
 Last commit: 07jul15
+
 link: https://github.com/mernst/java-getopt/network
 * Fix a null pointer dereference bug
 
 ## kevin-canadian/patch-1
 Last commit: 06sep13
+
 link: https://github.com/kevin-canadian/java-getopt/network
 * Add "package gnu.getopt".
 
 ## thelastender/master
 Last commit: 27nov14
+
 link: https://github.com/thelastender/java-getopt/network
 * Create README.md
 
 ## hildo/demoPackageDefined
 Last commit: 03mar15
+
 link: https://github.com/hildo/java-getopt/network
 * Demo: add package gnu.getopt
 * Reindent
