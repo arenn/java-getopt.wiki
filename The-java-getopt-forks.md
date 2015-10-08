@@ -31,6 +31,8 @@ link: https://github.com/popovb/java-getopt/network
 ## hildo/mstarVersion
 Last commit: 03mar15
 
+Build system: Maven.
+
 link: https://github.com/hildo/java-getopt/network
 * Add pom.xml for Maven builds
 * .gitignore
