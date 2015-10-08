@@ -9,7 +9,7 @@ The list of forks/branches can be seen on https://github.com/arenn/java-getopt/n
 ## obourdon/master
 Last commit: 06jan15
 
-Build system: Maven, but arenn's buildx.xml and Makefile have been kept.
+Build system: Maven, but arenn's buildx.xml and Makefile have been kept.  Nontrivial pom.xml with deploy and checkstyle plugins.
 
 link: https://github.com/obourdon/java-getopt/network
 * Add pom.xml for Maven builds
@@ -35,7 +35,7 @@ link: https://github.com/popovb/java-getopt/network
 ## hildo/mstarVersion
 Last commit: 03mar15
 
-Build system: Maven.
+Build system: Maven (minimal pom.xml)
 
 link: https://github.com/hildo/java-getopt/network
 * Add pom.xml for Maven builds
