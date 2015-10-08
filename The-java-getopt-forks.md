@@ -61,6 +61,8 @@ link: https://github.com/floscher/java-getopt/network
 ## floscher/master
 Last commit: 22may15
 
+Build system: Gradle only
+
 link: https://github.com/floscher/java-getopt/network
 * Add Gradle support:
   * Add build.gradle
