@@ -94,13 +94,14 @@ link: https://github.com/floscher/java-getopt/network
 * .gitignore
 * Remove Makefile
 
-# Other forks
-
 ## mernst/master
 Last commit: 07jul15
 
 link: https://github.com/mernst/java-getopt/network
 * Fix a null pointer dereference bug
+* (Only 3 lines changed)
+
+# Other forks
 
 ## kevin-canadian/patch-1
 Last commit: 06sep13
