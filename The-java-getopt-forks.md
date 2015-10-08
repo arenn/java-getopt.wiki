@@ -41,7 +41,7 @@ link: https://github.com/hildo/java-getopt/network
 ## typetools/master
 Last commit: 11aug15
 
-Build system: Makefile, but there is also an Ant buildx.xml in gnu/getopt/
+Build system: Makefile, but there is still arenn's unmodified Ant buildx.xml in gnu/getopt/
 
 link: https://github.com/typetools/java-getopt/network
 * Important adaptation to the nice Checker Framework: http://types.cs.washington.edu/checker-framework/
