@@ -22,6 +22,8 @@ link: https://github.com/obourdon/java-getopt/network
 ## popovb/master
 Last commit: 20jan15
 
+Build system: Ant.
+
 link: https://github.com/popovb/java-getopt/network
 * Move files around
 * Fix build.xml; build.xml generates javadoc
