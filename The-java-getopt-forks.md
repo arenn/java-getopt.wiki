@@ -9,6 +9,8 @@ The list of forks/branches can be seen on https://github.com/arenn/java-getopt/n
 ## obourdon/master
 Last commit: 06jan15
 
+Build system: Maven, but arenn's buildx.xml and Makefile have been kept.
+
 link: https://github.com/obourdon/java-getopt/network
 * Add pom.xml for Maven builds
 * Delete *.class
