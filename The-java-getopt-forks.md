@@ -82,6 +82,8 @@ link: https://github.com/floscher/java-getopt/network
 ## floscher/refactoring
 Last commit: 23may15
 
+Build system: Ant and Makefile.
+
 link: https://github.com/floscher/java-getopt/network
 * Switch to LGPLv3
 * Add toplevel Makefile
